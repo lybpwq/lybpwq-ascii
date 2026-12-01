@@ -1,4 +1,4 @@
-# lybpwq-ascii 🐳
+# lybpwq-ascii 
 
 **一个文件、零依赖、在终端里放视频的 ASCII 播放器。**
 
