@@ -70,6 +70,7 @@ ascii "视频.mp4" 20                  # 指定帧率
 ascii "视频.mp4" 30 --no-color       # 代码黑白
 ascii-hd "视频.mp4" 20               # 半块色块（一格两像素，更细）
 ascii-hd "视频.mp4" 20 --no-color    # 半块色块黑白
+ascii(代码)ascii-hd(色块) "/sdcard/DCIM/Camera/video_20261127_180319.mp4（视频路径）" 20（帧率） 160（宽度） --speed=50(速度） --height=50（高度） --no-color（黑白） --no-audio（无声音) --keep(视频保持最后一帧) --flow=1（调高加帧率降画质)
 ```
 
 ### 三个旋钮
