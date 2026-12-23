@@ -374,12 +374,12 @@ def do_install():
     termux = bool(prefix) and "com.termux" in prefix and os.path.isdir(os.path.join(prefix, "bin"))
     if termux:
         bin_dir = os.path.join(prefix, "bin")
-        share = os.path.join(prefix, "share", "dafish")
+        share = os.path.join(prefix, "share", "lybpwq")
         shebang = "#!/data/data/com.termux/files/usr/bin/bash"
     elif os.name == "posix":
         home = os.path.expanduser("~")
         bin_dir = os.path.join(home, ".local", "bin")
-        share = os.path.join(home, ".local", "share", "dafish")
+        share = os.path.join(home, ".local", "share", "lybpwq")
         shebang = "#!/usr/bin/env bash"
     else:
         die("自动安装支持 Termux / Linux / macOS。Windows 直接跑：python 播放器.py 视频.mp4")
@@ -886,7 +886,7 @@ def main():
                 continue
     if tmpdir is None:
         tmpdir = os.getcwd()
-    errlog = os.path.join(tmpdir, ".大肥鱼播放器日志.txt")
+    errlog = os.path.join(tmpdir, ".lybpwq-ascii.log")
 
     audio_proc = None
     audio_note = "关闭（--no-audio）"
